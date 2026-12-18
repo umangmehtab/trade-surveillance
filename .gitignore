@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.surveillance/
+# Local source material and recording
+/mt5_demo.csv
+/PHOTO-2026-10-27-20-53-42.jpg
+/RMS_Trade_Surveillance_Report_2026-08-13.docx
+/Trade Surveillance Walkthrough.mp4
